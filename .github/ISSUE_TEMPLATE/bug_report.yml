@@ -63,8 +63,8 @@ body:
         cannot be acted on. Leave blank for a parser or structure problem, where
         no ABYC citation applies.
       placeholder: |
-        ABYC E-11 (2018) Table 6A, 105C column, outside engine spaces.
-        Republished at https://boathowto.com/wiresize/wiresize_tables_abyc.pdf p.2
+        ABYC E-11, edition not stated, Table 6A, 105C column, outside engine spaces.
+        Republished at https://boathowto.com/wiresize/wiresize_tables_abyc.pdf p.1
     validations:
       required: false
 

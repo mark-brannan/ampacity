@@ -21,6 +21,8 @@ URL. Summarised:
 
 - **ABYC E-11** values are transcribed from Table 6A as republished with ABYC's
   permission at <https://boathowto.com/wiresize/wiresize_tables_abyc.pdf>.
+  That PDF does not state which edition of E-11 it reproduces, so check a table
+  number against the edition you hold.
 - **NEC** values are transcribed from attributed third-party technical
   reproductions — manufacturer and distributor ampacity publications, and a US
   state fire marshal's reproduction of an adopted amendment — cross-checked so
