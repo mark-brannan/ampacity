@@ -84,6 +84,26 @@ test('standard_fuse_ratings ascend and are all positive', () => {
   }
 })
 
+// The source prints 0.7, 0.6, 0.5, 0.4 for AC beside a single 0.7 for DC;
+// reading the AC column into this key is the mistake this pins.
+test('a DC bundle derates by 0.7 at every size from two conductors up', () => {
+  assert.deepEqual(data.bundle_factors_dc, [
+    { max_conductors: 1, factor: 1.0 },
+    { max_conductors: null, factor: 0.7 },
+  ])
+})
+
+test('ampacity fixtures reproduce Table 6A with the engine-space and bundle factors', () => {
+  assert.ok(fixtures.ampacity.length > 0)
+  for (const f of fixtures.ampacity) {
+    let amps = data.ampacity_outside_engine_spaces[String(f.insulation_c)][f.awg]
+    if (f.engine_space) amps *= data.engine_space_factor[String(f.insulation_c)]
+    amps *= data.bundle_factors_dc.find((b) =>
+      b.max_conductors === null || f.bundle <= b.max_conductors).factor
+    assert.equal(Math.round(amps * 10) / 10, f.amps, JSON.stringify(f))
+  }
+})
+
 // A fixture naming a conductor the data does not describe would let a port
 // pass this suite while disagreeing with the tables it is meant to reproduce.
 test('every AWG size a fixture expects exists in the data', () => {

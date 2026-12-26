@@ -9,7 +9,7 @@
       { "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol2/xml/CFR-2025-title33-vol2-sec183-425.xml", "what": "GPO govinfo annual CFR", "edition": "revised as of 2025-07-01" },
       { "url": "https://www.govinfo.gov/content/pkg/FR-1977-01-31/pdf/FR-1977-01-31.pdf", "what": "Federal Register final rule CGD 73-217, 42 FR 5944", "edition": "1977-01-31, pages 5944-5945" }
     ],
-    "cross_check": "All four sources agree on every cell. The outside-engine-space table, the bundling factors and the 75 C to 200 C engine-space factors are identical to the ABYC E-11 Table 6A values in data/e11.json; the one difference is 60 C in engine spaces, which E-11 does not permit and 33 CFR 183.425 permits at 0.58.",
+    "cross_check": "All four sources agree on every cell. The outside-engine-space table and the 75 C to 200 C engine-space factors are identical to the ABYC E-11 Table 6A values in data/e11.json. Two things differ: 60 C in engine spaces, which E-11 does not permit and 33 CFR 183.425 permits at 0.58; and bundling, where E-11 gives DC circuits 0.7 at every bundle size and 33 CFR 183.425 falls from 0.7 to 0.4 as the bundle grows.",
     "scope": "Applies to boats under 33 CFR Part 183 (recreational boats with electrical systems, section 183.401). Bundling factors are mandatory only for conductors carrying 50 volts or more (section 183.435(b)); section 183.430 imposes no bundling derate on lower-voltage conductors.",
     "transcribed": "2026-09-15"
   },

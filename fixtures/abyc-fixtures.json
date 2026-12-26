@@ -12,7 +12,9 @@
     { "awg": "12", "insulation_c": 105, "engine_space": false, "bundle": 1, "amps": 45 },
     { "awg": "12", "insulation_c": 105, "engine_space": true, "bundle": 1, "amps": 38.3 },
     { "awg": "4/0", "insulation_c": 105, "engine_space": false, "bundle": 1, "amps": 445 },
-    { "awg": "12", "insulation_c": 105, "engine_space": false, "bundle": 5, "amps": 27 }
+    { "awg": "12", "insulation_c": 105, "engine_space": false, "bundle": 2, "amps": 31.5 },
+    { "awg": "12", "insulation_c": 105, "engine_space": false, "bundle": 5, "amps": 31.5 },
+    { "awg": "12", "insulation_c": 105, "engine_space": false, "bundle": 30, "amps": 31.5 }
   ],
   "not_permitted": [
     { "insulation_c": 60, "engine_space": true }
