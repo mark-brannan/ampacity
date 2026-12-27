@@ -14,6 +14,13 @@ they are. E-11 derates for engine spaces and bundling; the NEC derates for
 ambient and for conductor count in a raceway. Their shapes differ because the
 tables differ, and a consumer picks the one its jurisdiction adopted.
 
+**Do not apply E-11's derating factors to amperages taken from ISO 13297, the
+metric (mm²) small-craft standard.** They correct E-11's own AWG table, whose
+amperages are for a single conductor that is not bundled. ISO 13297 starts from
+amperages for bundles of up to three conductors and has its own bundling and
+engine-room factors. Mixing the two can give a wrong ampacity. No file here
+covers metric sizes.
+
 ## Provenance
 
 Every value's source is recorded in the JSON itself under `provenance`, with a
