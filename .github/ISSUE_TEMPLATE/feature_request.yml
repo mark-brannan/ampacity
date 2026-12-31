@@ -16,8 +16,9 @@ body:
       label: Which table or value
       description: Name it as E-11 names it.
       placeholder: >
-        E-11 Table 6B — allowable amperage inside engine spaces, as published
-        rather than as a factor applied to Table 6A.
+        E-11 Table 6A (edition not stated by our source) — the inside engine
+        spaces columns, as published rather than as a factor applied to the
+        outside engine spaces columns.
     validations:
       required: true
 
