@@ -74,10 +74,10 @@ test('bundling factors cover from one conductor up, ascend in size and fall in f
   }
 })
 
-// 33 CFR 183.425 Table 5 and ABYC E-11 Table 6A carry the same numbers. That
-// is recorded in both files' provenance, and this pins it: if either file is
-// corrected and the other is not, one of them is now wrong.
-test('Table 5 agrees with the E-11 table wherever both speak', () => {
+// 33 CFR 183.425 Table 5 and ABYC E-11 Table 6A carry the same amperages and
+// engine-space factors. That is recorded in both files' provenance, and this
+// pins it: if either file is corrected and the other is not, one is now wrong.
+test('Table 5 agrees with the E-11 table on amperage and engine-space factors', () => {
   for (const rating of RATINGS) {
     assert.deepEqual(
       data.ampacity_outside_engine_spaces[rating],
@@ -88,8 +88,7 @@ test('Table 5 agrees with the E-11 table wherever both speak', () => {
       assert.equal(data.engine_space_factor[rating], e11.engine_space_factor[rating])
     }
   }
-  // E-11 has no explicit 1-2 conductor band; the rest must match exactly.
-  assert.deepEqual(data.bundle_factors_50v_and_above.slice(1), e11.bundle_factors_dc.slice(1))
+  // Bundling is left out on purpose: E-11's DC factor is flat, Table 5's steps down.
 })
 
 // The fixtures are a contract for ports, so the reference derivation is spelled
