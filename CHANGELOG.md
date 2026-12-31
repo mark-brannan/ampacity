@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/mark-brannan/ampacity/compare/v0.1.1...v0.1.2) (2026-12-31)
+
+
+### Fixed
+
+* **e11:** derates do not apply to metric wire sizes ([#30](https://github.com/mark-brannan/ampacity/issues/30)) ([e1f2258](https://github.com/mark-brannan/ampacity/commit/e1f2258017d92aabf53039c6f5dcb686039b4b06))
+
 ## [0.1.1](https://github.com/mark-brannan/ampacity/compare/v0.1.0...v0.1.1) (2026-11-02)
 
 
